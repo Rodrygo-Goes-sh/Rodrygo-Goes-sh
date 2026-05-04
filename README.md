@@ -1,16 +1,15 @@
-## Hi there 👋
+# 🛡️ SYSTEM SENTINEL | Rodrygo-Goes-sh
+> **Identity:** Ashfak | Cybersecurity Student 🛡️⚡️
+> **Status:** Solo by Design. Leveling up in silence. 💎
 
-<!--
-**Rodrygo-Goes-sh/Rodrygo-Goes-sh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Digital Arsenal
+- 🟢 Network Defense & Pentesting
+- 🔴 Linux & Shell Scripting
+- 🟡 Python for Security
 
-Here are some ideas to get you started:
+### ⚪️ Madridista Legacy
+- **Real Madrid CF** | R11 *Hasta El Final* 🪄
+- Inspired by the Starboy energy of Rodrygo Goes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+"Focus on the goal. The rest is just noise." ⚽️⚔️
